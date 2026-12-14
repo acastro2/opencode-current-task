@@ -1,0 +1,11 @@
+{
+  "name": "opencode-current-task",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "CURRENT TASK panel in the OpenCode TUI sidebar: the session's harness workstream objective",
+  "main": "./index.js",
+  "exports": { ".": "./index.js", "./tui": "./tui.js" },
+  "files": ["index.js", "tui.js"],
+  "peerDependencies": { "@opentui/core": ">=0.5.17" },
+  "license": "MIT"
+}
